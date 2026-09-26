@@ -12,7 +12,7 @@
   - Podcasts: [Security Now](https://twit.tv/shows/security-now) :heavy_plus_sign: [Darknet Diaries](https://darknetdiaries.com/)
   - Investigative journalism: [404 Media](https://www.404media.co/) :heavy_plus_sign: [Krebs on Security](https://krebsonsecurity.com/)
   - YouTube channels: [John Savill's Technical Training](https://www.youtube.com/@NTFAQGuy) :heavy_plus_sign: [TechWorld with Nana](https://www.youtube.com/@TechWorldwithNana) :heavy_plus_sign: [IBM Technology](https://www.youtube.com/@IBMTechnology)
-  - Videogames: [LIMBO](https://playdead.com/games/limbo/) :heavy_plus_sign: [2048](https://play2048.co/classic)
+  - Videogames: [LIMBO](https://playdead.com/games/limbo/) :heavy_plus_sign: [INSIDE](https://playdead.com/games/inside/) :heavy_plus_sign: [2048](https://play2048.co/classic)
 - Others:
   - [Trabajo Fin de Máster](https://github.com/pedrofdez26/pedrofdez26/blob/main/Documents/TFM.pdf)
   - [Trabajo Fin de Grado](https://github.com/pedrofdez26/pedrofdez26/blob/main/Documents/TFG.pdf)
