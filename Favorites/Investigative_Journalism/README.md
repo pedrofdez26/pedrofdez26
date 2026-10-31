@@ -1,0 +1,2 @@
+- [404 Media](https://www.404media.co/)
+- [Krebs on Security](https://krebsonsecurity.com/)

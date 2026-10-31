@@ -1,0 +1,3 @@
+- [IBM Technology](https://www.youtube.com/@IBMTechnology)
+- [John Savill's Technical Training](https://www.youtube.com/@NTFAQGuy)
+- [TechWorld with Nana](https://www.youtube.com/@TechWorldwithNana)
