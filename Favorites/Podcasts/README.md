@@ -1,6 +1,7 @@
 - [Darknet Diaries](https://darknetdiaries.com/)
 - [Death in Ice Valley](https://www.bbc.co.uk/programmes/p060ms2h)
 - [Kill List](https://www.novelmedia.co.uk/shows/kill-list)
+- [Open Source Security](https://opensourcesecurity.io/)
 - [Ransom Man](https://www.bbc.co.uk/programmes/m0000nfh)
 - [Security Now](https://twit.tv/shows/security-now)
 - [The Lazarus Heist](https://www.bbc.com/audio/brand/w13xtvg9)
